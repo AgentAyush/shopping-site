@@ -1,5 +1,5 @@
 import { createSlice, PayloadAction } from "@reduxjs/toolkit";
-import { products } from "@/data/products";
+import { products } from "../data/products"
 
 interface ProductsState {
   items: typeof products;
